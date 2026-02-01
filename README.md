@@ -2,7 +2,11 @@
 
 An interactive desktop application for visualizing Dijkstra's shortest path algorithm. Click directly on graph nodes to select source and destination, then find the shortest path with a button click!
 
-## Features
+![Dijkstra Visualization](https://img.shields.io/badge/Python-3.7+-blue.svg)
+![GUI](https://img.shields.io/badge/GUI-Tkinter-green.svg)
+![Algorithm](https://img.shields.io/badge/Algorithm-Dijkstra-orange.svg)
+
+## 🎯 Features
 
 - **Interactive GUI**: Full desktop application with point-and-click interface
 - **Click-to-Select Nodes**: Click directly on nodes in the graph to select source and destination
@@ -18,7 +22,25 @@ An interactive desktop application for visualizing Dijkstra's shortest path algo
 - **Complete Results Display**: Shows path details, total distance, and algorithm execution
 - **Customizable Parameters**: Adjust node count, edge density, and weight ranges
 
-## Requirements
+## 🚀 Quick Start
+
+1. **Clone the repository**:
+```bash
+git clone https://github.com/donjunior01/dijkstra_virsualisation.git
+cd dijkstra_virsualisation
+```
+
+2. **Install dependencies**:
+```bash
+pip install -r requirements.txt
+```
+
+3. **Run the application**:
+```bash
+python dijkstra_gui_app.py
+```
+
+## 📋 Requirements
 
 - Python 3.7+
 - NetworkX 3.0+
@@ -37,7 +59,7 @@ An interactive desktop application for visualizing Dijkstra's shortest path algo
 pip install -r requirements.txt
 ```
 
-## Usage
+## 🎮 Usage
 
 ### Launch the GUI Application
 
@@ -81,7 +103,7 @@ run_gui.bat
    - Generate new graphs with different parameters
    - Observe how the algorithm visits nodes during execution
 
-## GUI Interface
+## 🖥️ GUI Interface
 
 ### Left Panel - Controls
 - **Graph Generation**: Configure node count, edge density, and weight ranges
@@ -100,7 +122,7 @@ run_gui.bat
 - Shows current application state and provides guidance
 - Displays operation results and next step instructions
 
-## Project Files
+## 📁 Project Files
 
 - `dijkstra_gui_app.py` - Main interactive GUI application
 - `run_gui_app.py` - Application launcher with dependency checking
@@ -108,7 +130,7 @@ run_gui.bat
 - `requirements.txt` - Python dependencies list
 - `README.md` - This documentation file
 
-## Algorithm Details
+## 🔧 Algorithm Details
 
 The application implements Dijkstra's shortest path algorithm:
 
@@ -121,7 +143,7 @@ The application implements Dijkstra's shortest path algorithm:
 **Time Complexity**: O((V + E) log V) using binary heap
 **Space Complexity**: O(V) for distances and predecessors
 
-## Technical Implementation
+## 💻 Technical Implementation
 
 - **GUI Framework**: Tkinter for native cross-platform interface
 - **Graph Visualization**: Matplotlib with interactive canvas
@@ -130,7 +152,7 @@ The application implements Dijkstra's shortest path algorithm:
 - **Event Handling**: Mouse click detection for node selection
 - **Real-time Updates**: Dynamic graph redrawing with color coding
 
-## Troubleshooting
+## 🐛 Troubleshooting
 
 **Application won't start:**
 - Check Python installation: `py --version`
@@ -146,7 +168,23 @@ The application implements Dijkstra's shortest path algorithm:
 - Try generating a new graph
 - Increase edge density setting
 
-## Educational Use
+## 📸 Screenshots
+
+### Main Interface
+The application features an intuitive GUI with:
+- Interactive graph visualization on the right
+- Control panel with settings on the left
+- Real-time feedback and results display
+
+### Color-Coded Visualization
+- 🟢 **Green**: Source node
+- 🩷 **Pink**: Destination node
+- 🟠 **Orange**: Shortest path nodes
+- 🟡 **Light Yellow**: Visited nodes during search
+- 🔵 **Light Blue**: Unvisited nodes
+- 🔴 **Red Lines**: Shortest path edges
+
+## 🎓 Educational Use
 
 Perfect for:
 - Learning Dijkstra's algorithm visually
